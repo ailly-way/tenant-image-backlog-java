@@ -1,0 +1,19 @@
+# tenant-image-backlog-java
+
+> A Java 17 service example that gates tenant image batches by account state and paces submissions through a queue.
+
+## What this repository proves
+
+User outcome: Shows an auditable account-state decision before a paced asynchronous image batch submission.
+Use case: tenant image backlog
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.image.batch.submit`
+
+Infrai capabilities used: queue.publish, image.batch.submit, image.batch.status
+Runnable entry points: see README.md
+Verification sources: `src/test/java/dev/infrai/backlog/TenantImageBacklogServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
